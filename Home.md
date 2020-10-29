@@ -75,3 +75,14 @@ Let’s visualize our training model and testing model:
 
 > * # Predicting the Test set results
 > * y_pred = regressor.predict(X_test)
+
+## Testing the performance of predictions:
+from sklearn import metrics
+> * Mean absolute error
+`metrics.mean_absolute_error(y_test, predictions)`
+
+> * Mean squared error
+`metrics.mean_squared_error(y_test, predictions)`
+
+> * Root mean squared error
+`np.sqrt(metrics.mean_squared_error(y_test, predictions))`
