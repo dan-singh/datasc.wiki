@@ -1,8 +1,8 @@
 **Welcome to the datasc wiki!**
 ## **Linear Regression with Python**
 Basic Steps of Machine learning in linear regression
-1. Training
-2. Predict
+> 1. Training
+> 2. Predict
 Okay, we will use 4 libraries such as numpy and pandas to work with data set, sklearn to implement machine learning functions, and matplotlib to visualize our plots for viewing:
 
 > *  `import numpy as np`
