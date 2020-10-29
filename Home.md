@@ -1,4 +1,14 @@
 **Welcome to the datasc wiki!**
+
+# Regression analysis
+In statistical modeling, regression analysis is a set of statistical processes for estimating the relationships between a dependent variable and one or more independent variables. 
+Y_i=f(X_i, \beta)+e_i
+Y_i	=	dependent variable
+f	=	function
+X_i	=	independent variable
+\beta	=	unknown parameters
+e_i	=	error terms
+
 ## **Linear Regression with Python**
 Basic Steps of Machine learning in linear regression
 > 1. Training
