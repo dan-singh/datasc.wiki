@@ -1,5 +1,5 @@
 **Welcome to the datasc wiki!**
-Linear Regression with Python
+## **Linear Regression with Python**
 Before moving on, we summarize 2 basic steps of Machine Learning as per below:
 1. Training
 2. Predict
