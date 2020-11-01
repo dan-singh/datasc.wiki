@@ -12,4 +12,4 @@
 
 **Reinforcement Learning**
 
-** Loss or Cost Function **
+**Loss or Cost Function**
