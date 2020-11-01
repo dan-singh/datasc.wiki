@@ -9,3 +9,5 @@
 **Supervised Learning**
 
 **UnSupervised Learning**
+
+**Reinforcement Learning**
