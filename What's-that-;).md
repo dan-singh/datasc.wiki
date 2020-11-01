@@ -4,3 +4,8 @@
 **Deep Learning**
 > Being sarcastically referred as Machine learning on adrenaline or steroids, Deep Learning enables enhanced and performance boosted capability by having multiple layer of computational nodes which grinds data to deliver a final result as in form of prediction.
 
+**Neural Network**
+
+**Supervised Learning**
+
+**UnSupervised Learning**
