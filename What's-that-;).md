@@ -11,3 +11,5 @@
 **UnSupervised Learning**
 
 **Reinforcement Learning**
+
+** Loss or Cost Function **
