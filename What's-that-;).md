@@ -4,6 +4,11 @@
 **Deep Learning**
 > Being sarcastically referred as Machine learning on adrenaline or steroids, Deep Learning enables enhanced and performance boosted capability by having multiple layer of computational nodes which grinds data to deliver a final result as in form of prediction.
 
+**Gradient Descent**
+# Gradient Descent is a concept leading to an algorithm used for optimization of differentiable function in order to find local minima.
+ 
+> ![](file:///C:/Users/dsusa/Downloads/Data%20Scientist/Gradient%20Decent.png)
+
 **Neural Network**
 
 **Supervised Learning**
