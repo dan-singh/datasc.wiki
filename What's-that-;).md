@@ -7,7 +7,7 @@
 **Gradient Descent**
 > Gradient Descent is a concept leading to an algorithm used for optimization of differentiable function in order to find local minima.
 ![](C:\Users\dsusa\Downloads\GradientDecent.jpg)
-
+![Gradient Descent pic](C:\Users\dsusa\Downloads\GradientDecent.jpg)
 **Neural Network**
 
 **Supervised Learning**
