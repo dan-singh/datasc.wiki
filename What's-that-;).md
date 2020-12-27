@@ -25,3 +25,8 @@ It is a function that measures the performance of a Machine Learning model for g
 
 * **Minimized** - then returned value is usually called cost, loss or error. The goal is to find the values of model parameters for which Cost Function return as small number as possible.
 * **Maximized** - then the value it yields is named a reward. The goal is to find values of model parameters for which returned number is as large as possible.
+
+
+
+### Confusion Matrix
+
