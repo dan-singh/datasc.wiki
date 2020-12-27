@@ -30,3 +30,9 @@ It is a function that measures the performance of a Machine Learning model for g
 
 ### Confusion Matrix
 
+**Basic Terms to Keep in Mind**
+* True Positive (TP): These are the events that were correctly predicted by the model as "occurred = Yes."
+* True Negative (TN): These are the events that were correctly predicted by the model as "not occurred = No."
+* False Positive (FP): These are the events that were predicted as "occurred = Yes," but in reality, it was "not occurred = No."
+* False Negative (FN): This is the opposite of FP, i.e. predicted as "not occurred = No," but in reality, it was "occurred = Yes."
+
